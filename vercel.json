@@ -1,5 +1,4 @@
- 
-{
+﻿{
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "backend": {
@@ -26,8 +25,3 @@
     }
   ]
 }
- 
-   "bindings": [
-     { "type": "service", "service": "inventory", "format": "url", "env": "INVENTORY_URL" }
-   ]
- 
